@@ -91,3 +91,57 @@ Neofetch: Reunirá información el escritorio o servidor. La información que mu
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 Sudo/ sudo su : para permitir que el usuario creado durante la instalación pueda ejecutar todos los comandos de administración.
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+uname es un programa de Unix y sistemas operativos de tipo Unix que imprime el nombre, versión y otros detalles de la máquina y el sistema operativo que se está ejecutando en ella.
+
+Algunos de sus parámetros son:
+
+uname -s	Enseña el tipo de nucleo, por ejemplo Linux
+uname -p	Enseña el tipo del procesador, en caso de no conocerse mostrará “unknown”
+uname -m	Enseña la arquitectura del procesador: x86 para 32 bits y x86_64 para 64 bits
+uname -n	Enseña el nombre que le hemos dado al equipo para la red, si no lo cambiamos será el que le dimos en la instalación de nuestra distribución. Este nombre se toma de /etc/hostname por lo que se puede cambiar en este archivo
+uname -o	Devuelve el Sistema Operativo que estamos usando, suele detectar como GNU/Linux en las distribuciones que he comprobado
+uname -r	Enseña la información del kernel que tenemos en uso en este mismo momento, si reiniciamos y usamos otro kernel cambiará al ejecutar este comando
+uname -v	Se usa para saber la fecha en la que se publicó el kernel que tenemos en uso a este instante
+uname -i	Enseña la plataforma para el hardware, siempre vi que devolviera “unknown”
+uname -a	Este es el más completo de todos los parámetros ya que -a hace referencia a all mostrando toda la información de los anteriores menos -i y -p si son desconocidos.
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+ls: Por defecto, el comando ls en solitario, listará los archivos y directorios de la ruta (path) en la que se encuentre el usuario.
+
+ls tiene diversos tipos de parámetros:
+
+ls -a
+
+Este comando enseña los archivos y directorios dentro del directorio actual, incluye los archivos y directorios ocultos.
+
+ls -t
+
+ Este comando ordena los archivos por fecha de modificación.
+
+ls -X
+
+Ordena los archivos por extensión.
+
+ls -l
+
+Enseña toda la información: usuario, grupo, permisos, tamaño, fecha y hora de creación.
+
+ls -lh
+
+Enseña la misma información que ls -l pero con las unidades de tamaño en KB, MB, etc.
+
+ls -R
+
+Enseña el contenido de todos los subdirectorios de forma recursiva.
+
+ls -S
+
+Ordena los resultados por tamaño de archivo. 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+mkdir: Este comando es utilzado para crear un nuevo subdirectorio o carpeta en el sistema de archivos. El nombre mkdir de las palabras make subdirectory que quieren decir: crear subdirectorio en inglés.
+
+para crear un directorio con un nombre simple se puede usar por ejemplo mkdir Gerald
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+cd:  es usado para en sistemas operativos del tipo UNIX como GNU/Linux para cambiar el directorio de trabajo.
+
+directorio especial .. o directorio padre, dará la posibilidad de mover tantos directorios hacia atrás como directorios padres se tengan. Si el usuario se encuentra en el directorio F del ejemplo y se ejecuta cd .. el usuario se desplazará un directorio hacia atrás, en cambio si desde el directorio F ejecutamos cd ../.. el usuario se moverá 2 directorios hacia atrás.
