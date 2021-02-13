@@ -145,3 +145,35 @@ para crear un directorio con un nombre simple se puede usar por ejemplo mkdir Ge
 cd:  es usado para en sistemas operativos del tipo UNIX como GNU/Linux para cambiar el directorio de trabajo.
 
 directorio especial .. o directorio padre, dará la posibilidad de mover tantos directorios hacia atrás como directorios padres se tengan. Si el usuario se encuentra en el directorio F del ejemplo y se ejecuta cd .. el usuario se desplazará un directorio hacia atrás, en cambio si desde el directorio F ejecutamos cd ../.. el usuario se moverá 2 directorios hacia atrás.
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+ip: Muestra todas las interfaces asociadas a la IP address
+Ejemplos: ip -4 addr Parámetros: (i)> enseña y cambia las interfacez de la red, (r): muestra y cambia la tabla de rutas, (n): enseña y cambia objetos cercanos, enseña y cambia protocolos(addr/a)>
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+exit: Se utiliza para salir de la terminal que se está ejecutando.
+Parámetros: N/A  
+Ejemplos: $exit
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+lsb_release: Muestra una distribución más especifica de la información.
+
+Parámetros:-i;--id: enseña la cadena string del distribuidor.
+Ejemplos:  -v: Muestra la version LSB lsb_release -a,
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+clear: Se emplea para eliminar toda la información usada en la terminal y refrescarla.
+
+Parámetros: N/A
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+pwd: muestra los directorios de diversos archivos.
+
+Parámetros: -L: muestra el path simbólico, -P: muestra la terminal actual
+
+Ejemplos: /logs$ /bin/pwd
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+/home: Hace la redirección al inicio de Linux
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+Touch: Este comando es empleado para crear un archivo usando un tiempo específico  es un comando usado para crear, cambiar y modificar el tiempo de un documento.  
+Parámetros: -a: puede entrar a algún documento, -c: es usado para crear o no un archivo, -c-d: usado para ingresar y modificar el tiempo, -m: es usado para cambiar la modificación del tiempo.  
+Ejemplos: touch Doc1 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+cat:este comando es empleado para leer archivos sin editarlos, puede  ver, crear, y concatenar documentos. 
+Ejemplos: $cat file 1file2
+---------------------------------------------------------------------------------------------------------------------------------------------------------
